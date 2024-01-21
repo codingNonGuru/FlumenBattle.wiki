@@ -1,4 +1,4 @@
-**Flumen** takes place in a fabulously queer open world filled to the brim with exciting lore & adventure.
+**Flumen** takes place in a fabulously queer open world filled to the brim with exciting lore & adventure:
 
 * **Lead** a group of heroes into exploring, trading, fighting, scheming, crafting & building
 
@@ -16,5 +16,6 @@
 
 * **Survive** epic late-game invasions & other cataclysms that threaten the world you live in
 
+* **Bear witness** to an unfolding history shaped by class, nation & gender struggles and weave your own, personal story into it
 
 
