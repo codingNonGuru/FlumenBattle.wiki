@@ -18,6 +18,6 @@
 
 * **Survive** epic late-game invasions & other cataclysms that threaten the world you live in
 
-* **Bear witness** to an unfolding history shaped by class, nation & gender struggles and weave your own, personal story into it
+* **Bear witness** to an ever-changing world shaped by class, nation & gender struggles and weave your own, personal story into its unfolding history
 
 
