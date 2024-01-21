@@ -1,6 +1,6 @@
 # **Flumen** takes place in a fabulously queer open world filled to the brim with exciting lore & adventure:
 
-* **Lead** a group of heroes into exploring, trading, fighting, scheming, crafting & building
+* **Lead** a group of heroes into exploring, trading, fighting, scheming, crafting, building & nurturing
 
 * **Develop** your heroes by choosing feats, skills, spells, items & other means of making them unique
 
