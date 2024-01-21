@@ -12,7 +12,9 @@
 
 * **Build** a camp in the wilderness, gather resources, craft items, attract folk & nurture it into a settlement
 
-* **Settle** your own domain and build a kingdom
+* **Settle** your own domain and build a kingdom or republic worthy of renown
+
+* **Plan** strategically deep campaigns of war & diplomacy against your neighboring realms
 
 * **Survive** epic late-game invasions & other cataclysms that threaten the world you live in
 
