@@ -1,16 +1,12 @@
-Inspirations for the game:
+**Flumen** takes place in a fabulously queer open world filled to the brim with exciting lore & adventure.
 
-Mindustry (factory)
+**lead** a group of heroes into exploring, trading, fighting, scheming, crafting & building
 
-Majesty (spontaneity)
+**interact** with a wide variety of characters, groups & societies, each with their own personality & history
 
-Civilization (building on hexes)
+engage in tactically rich **combat** with hundreds of human & mythical foes
 
-Age of Wonders (global magic, combat, unit rosters)
+**settle** your own domain and build a kingdom
 
-D20 TTRPGs (character development, combat)
 
-Crusader Kings (personal relationships)
-
-Europa Universalis (empire building)
 
