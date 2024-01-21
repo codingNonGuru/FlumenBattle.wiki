@@ -1,12 +1,18 @@
 **Flumen** takes place in a fabulously queer open world filled to the brim with exciting lore & adventure.
 
-* **lead** a group of heroes into exploring, trading, fighting, scheming, crafting & building
+* **Lead** a group of heroes into exploring, trading, fighting, scheming, crafting & building
 
-* **interact** with a wide variety of characters, groups & societies, each with their own personality & history
+* **Interact** with a wide variety of characters, groups & societies, each with their own personality & history
 
-* engage in tactically rich **combat** with hundreds of human & mythical foes
+* Engage in tactically rich **combat** with hundreds of human & mythical foes
 
-* **settle** your own domain and build a kingdom
+* **Develop** your heroes by choosing feats, skills, spells, items & other means of making them unique
+
+* **Build** a camp in the wilderness, gather resources, craft items, attract folk & nurture it into a settlement
+
+* **Settle** your own domain and build a kingdom
+
+* **Survive** epic late-game invasions & other cataclysms that threaten the world you live in
 
 
 
