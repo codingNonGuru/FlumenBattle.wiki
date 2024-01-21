@@ -2,11 +2,13 @@
 
 * **Lead** a group of heroes into exploring, trading, fighting, scheming, crafting & building
 
+* **Develop** your heroes by choosing feats, skills, spells, items & other means of making them unique
+
+* **Travel** over land & sea in a vast world with diverse reliefs, climates, biomes & cultures
+
 * **Interact** with a wide variety of characters, groups & societies, each with their own personality & history
 
-* Engage in tactically rich **combat** with hundreds of human & mythical foes
-
-* **Develop** your heroes by choosing feats, skills, spells, items & other means of making them unique
+* **Engage** in tactically rich combat with hundreds of human & mythical foes
 
 * **Build** a camp in the wilderness, gather resources, craft items, attract folk & nurture it into a settlement
 
