@@ -4,7 +4,7 @@
 
 * **Develop** your heroes by choosing feats, skills, spells, items & other means of making them unique
 
-* **Travel** over land & sea in a vast world with diverse reliefs, climates, biomes & cultures
+* **Travel** over land & sea in a vast world with diverse reliefs, climates, biomes & cultures, where everything, from the death of kings to the spoiling of beer, is decided by the roll of a D20 dice
 
 * **Interact** with a wide variety of characters, groups & societies, each with their own personality & history
 
