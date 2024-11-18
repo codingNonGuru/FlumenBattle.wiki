@@ -13,3 +13,7 @@ Inspirations for the game:
 **Crusader Kings** (personal relationships)
 
 **Europa Universalis** (empire building)
+
+**Northgard** (seasonality)
+
+**Against the Storm** (supply chains, city building)
